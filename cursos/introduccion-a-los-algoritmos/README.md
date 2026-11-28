@@ -55,4 +55,10 @@ Serie de YouTube de 42 videos más un tráiler para aprender a pensar problemas 
 | 25 | Torres de Hanói en Python: se resuelven con 3 líneas de recursividad · estreno el 9 abr 2027 | [carpeta](05-recursion-y-divide-y-venceras/025-torres-de-hanoi/) |
 | 26 | Backtracking en Python: permutaciones y cómo salir de un laberinto · estreno el 16 abr 2027 | [carpeta](05-recursion-y-divide-y-venceras/026-backtracking/) |
 
+## Módulo 6 — Árboles y grafos
+
+| N.º | Video | Código |
+| --- | --- | --- |
+| 27 | Árboles (estructura de datos) en Python: raíz, hojas y profundidad · estreno el 23 abr 2027 | [carpeta](06-arboles-y-grafos/027-arboles/) |
+
 Los videos nuevos salen en [el canal](https://www.youtube.com/@bucledelycan); la carpeta de cada uno aparece aquí el día que se publica.
