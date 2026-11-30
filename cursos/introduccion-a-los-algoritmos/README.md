@@ -60,5 +60,11 @@ Serie de YouTube de 42 videos más un tráiler para aprender a pensar problemas 
 | N.º | Video | Código |
 | --- | --- | --- |
 | 27 | Árboles (estructura de datos) en Python: raíz, hojas y profundidad · estreno el 23 abr 2027 | [carpeta](06-arboles-y-grafos/027-arboles/) |
+| 28 | Árbol binario de búsqueda en Python: datos que se ordenan solos al llegar · estreno el 30 abr 2027 | [carpeta](06-arboles-y-grafos/028-arbol-binario-de-busqueda/) |
+| 29 | Recorridos de árboles binarios en Python: inorden, preorden y postorden · estreno el 7 may 2027 | [carpeta](06-arboles-y-grafos/029-recorridos-de-arboles/) |
+| 30 | Colas de prioridad y heaps en Python con heapq: como en urgencias · estreno el 14 may 2027 | [carpeta](06-arboles-y-grafos/030-heaps-y-heapq/) |
+| 31 | Grafos (estructura de datos) en Python: cómo representar una red y los puentes de Königsberg · estreno el 21 may 2027 | [carpeta](06-arboles-y-grafos/031-grafos/) |
+| 32 | BFS y DFS en Python: búsqueda en anchura y en profundidad en una red de amigos · estreno el 28 may 2027 | [carpeta](06-arboles-y-grafos/032-bfs-y-dfs/) |
+| 33 | Algoritmo de Dijkstra en Python: la ruta más corta en el metro · estreno el 4 jun 2027 | [carpeta](06-arboles-y-grafos/033-dijkstra/) |
 
 Los videos nuevos salen en [el canal](https://www.youtube.com/@bucledelycan); la carpeta de cada uno aparece aquí el día que se publica.
