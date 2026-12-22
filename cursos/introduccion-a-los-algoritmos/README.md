@@ -67,4 +67,23 @@ Serie de YouTube de 42 videos más un tráiler para aprender a pensar problemas 
 | 32 | BFS y DFS en Python: búsqueda en anchura y en profundidad en una red de amigos · estreno el 28 may 2027 | [carpeta](06-arboles-y-grafos/032-bfs-y-dfs/) |
 | 33 | Algoritmo de Dijkstra en Python: la ruta más corta en el metro · estreno el 4 jun 2027 | [carpeta](06-arboles-y-grafos/033-dijkstra/) |
 
+## Módulo 7 — Algoritmos voraces y programación dinámica
+
+| N.º | Video | Código |
+| --- | --- | --- |
+| 34 | Algoritmos voraces en Python: el cambio con menos monedas (y más reuniones) · estreno el 11 jun 2027 | [carpeta](07-voraces-y-programacion-dinamica/034-algoritmos-voraces/) |
+| 35 | El problema del cambio de monedas en Python: cuándo falla el algoritmo voraz · estreno el 18 jun 2027 | [carpeta](07-voraces-y-programacion-dinamica/035-cuando-lo-voraz-falla/) |
+| 36 | Programación dinámica en Python: memoización, o no calcular dos veces lo mismo · estreno el 25 jun 2027 | [carpeta](07-voraces-y-programacion-dinamica/036-memoizacion/) |
+| 37 | Programación dinámica en Python: tabulación, de abajo hacia arriba · estreno el 2 jul 2027 | [carpeta](07-voraces-y-programacion-dinamica/037-tabulacion/) |
+| 38 | Problema de la mochila en Python: fuerza bruta, voraz y programación dinámica · estreno el 9 jul 2027 | [carpeta](07-voraces-y-programacion-dinamica/038-problema-de-la-mochila/) |
+| 39 | Subsecuencia común más larga (LCS) en Python: cómo sabe tu editor qué cambió · estreno el 16 jul 2027 | [carpeta](07-voraces-y-programacion-dinamica/039-subsecuencia-comun-mas-larga/) |
+
+## Módulo 8 — Proyecto final
+
+| N.º | Video | Código |
+| --- | --- | --- |
+| 40 | 4 proyectos de Python para principiantes con algoritmos: elige y planea el tuyo · estreno el 23 jul 2027 | [carpeta](08-proyecto-final/040-planteamiento-del-proyecto/) |
+| 41 | Resolver un Sudoku en Python con backtracking: lo programo paso a paso desde cero · estreno el 30 jul 2027 | [carpeta](08-proyecto-final/041-construccion-paso-a-paso/) |
+| 42 | 3 proyectos de Python resueltos con algoritmos: rutas, buscador y presupuesto · estreno el 6 ago 2027 | [carpeta](08-proyecto-final/042-las-otras-opciones-resueltas/) |
+
 Los videos nuevos salen en [el canal](https://www.youtube.com/@bucledelycan); la carpeta de cada uno aparece aquí el día que se publica.

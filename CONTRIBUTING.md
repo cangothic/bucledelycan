@@ -4,7 +4,7 @@
 
 Cada curso termina con un proyecto final para hacerlo por tu cuenta, a tu ritmo: no hay fecha de entrega. Cuando se
 publica el video que lo plantea, el módulo final tiene un `proyecto.md` con las opciones. En el video siguiente se
-construye una opción en vivo y en el último se resuelven las otras: inténtalo antes de verlos.
+construye una opción paso a paso y en el último se resuelven las otras: inténtalo antes de verlos.
 
 Si quieres, comparte el enlace a tu repositorio en los comentarios del video que presenta el proyecto.
 

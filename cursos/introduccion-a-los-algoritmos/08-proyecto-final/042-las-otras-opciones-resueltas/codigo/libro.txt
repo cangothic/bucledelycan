@@ -1,0 +1,31 @@
+El cuaderno de lycan.
+Un algoritmo es un plan preciso que siempre termina.
+Antes de programar, escribo el plan en pseudocódigo.
+Una receta es un algoritmo; buscar en el diccionario de papel, también.
+Mi programa era lento con un millón de datos, y no sabía por qué.
+Big O no mide segundos: mide cómo crece el trabajo.
+Con timeit medí la teoría, y el cronómetro le dio la razón.
+Una lista guarda las cosas en orden, y agregar al final es barato.
+Agregar al principio de una lista es caro: todo se recorre.
+Una pila es el botón de deshacer: lo último que entra sale primero.
+Una cola es la fila del banco: el primero que llega sale primero.
+Un diccionario encuentra cualquier palabra de un vistazo.
+Un conjunto me dice si algo está, sin recorrer la lista.
+Buscar en una lista ordenada es partirla a la mitad, una y otra vez.
+Ordenar cuesta, pero después buscar es rapidísimo.
+Merge sort parte la lista, ordena las mitades y las mezcla.
+La recursión es una función que se llama a sí misma, con un caso base.
+El backtracking prueba un camino, y si se atora, regresa.
+Así salí del laberinto: probando, regresando y probando otra vez.
+Un árbol tiene raíz, ramas y hojas, y se dibuja al revés.
+Un heap me da, de todos, el más urgente.
+Un grafo son puntos y líneas: amigos, calles, estaciones.
+BFS cuenta saltos; Dijkstra suma minutos.
+La ruta con menos estaciones no siempre es la más rápida.
+Un algoritmo voraz toma lo mejor de ahora, y a veces se equivoca.
+La programación dinámica guarda lo que ya calculó, para no repetirlo.
+La mochila me enseñó a elegir: no siempre gana lo que más vale por kilo.
+Con una tabla, como la de la mochila, se comparan dos palabras.
+El Sudoku se resolvió solo: reglas, recursión y poda.
+Elegir bien la estructura de datos es la mitad de la solución.
+Planear, medir y elegir la estructura: eso me llevo del curso.
