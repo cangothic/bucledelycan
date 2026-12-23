@@ -7,7 +7,7 @@ Código de los videos de [@bucledelycan](https://www.youtube.com/@bucledelycan),
 | Curso | Videos con carpeta |
 | --- | --- |
 | [Introducción a los Algoritmos](cursos/introduccion-a-los-algoritmos/) | 42 de 42 |
-| [Introducción a la Inteligencia Artificial](cursos/introduccion-a-la-inteligencia-artificial/) | 4 de 42 |
+| [Introducción a la Inteligencia Artificial](cursos/introduccion-a-la-inteligencia-artificial/) | 9 de 42 |
 | [Especiales](cursos/especiales/) | 2 de 2 |
 
 ## Juegos
